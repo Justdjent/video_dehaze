@@ -1,0 +1,13 @@
+# footage and renders
+*.MP4
+*.mp4
+*.mov
+*.MOV
+output/
+# local environment
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+# local contact sheets
+analysis/*_sheet_*.jpg
